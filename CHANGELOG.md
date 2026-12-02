@@ -6,12 +6,12 @@
 
 ### Changed
 
-- Updated to Karma Conventions 1.23.0.329-SNAPSHOT
+- Updated to Karma Conventions 1.23.0
 - Updated to Gradle 9.9.3
 - Updated to AGP 9.5.3
-- Updated to OSHI 7.7.3
-- Updated to Kotlin 2.5.0-RC2
-- Updated to Kotlin Wrappers 2026.11.4
+- Updated to OSHI 7.8.0
+- Updated to Kotlin 2.5.0
+- Updated to Kotlin Wrappers 2026.11.5
 - Updated to Dokka 2.3.0
 - Updated to OSHI 7.8.0
 - Enabled ES2020 target for Kotlin/JS
